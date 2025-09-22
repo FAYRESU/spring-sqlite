@@ -1,0 +1,9 @@
+-- src/main/resources/schema.sql
+
+DROP TABLE IF EXISTS products;
+
+CREATE TABLE products (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    price REAL NOT NULL
+);
